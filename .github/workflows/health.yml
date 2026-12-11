@@ -1,7 +1,7 @@
 name: Live TV feed health
-# Tests every RUSSIAN TV live channel feed every 6 h; publishes health.json here (public, so the site can read it).
+# Tests every RUSSIAN TV live channel feed every 30 min; publishes health.json here (public, so the site can read it).
 on:
-  schedule: [{cron: '17 */6 * * *'}]
+  schedule: [{cron: '7,37 * * * *'}]
   workflow_dispatch:
 permissions: {contents: write}
 concurrency: {group: health, cancel-in-progress: false}
