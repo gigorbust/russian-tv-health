@@ -17,6 +17,7 @@ jobs:
           curl -fsSL --max-time 30 -o /tmp/channels.json https://russiantv.georgegayl.com/live_tv/channels.json
           [ -f health.json ] && cp health.json /tmp/prev.json || echo '{}' > /tmp/prev.json
           python3 health.py /tmp/channels.json /tmp/prev.json health.json
+          python3 park.py health.json parked.json
           git -c user.name=live-health-bot -c user.email=actions@github.com commit -qam "feed health $(date -u +%FT%TZ)" || true
           git add health.json; git -c user.name=live-health-bot -c user.email=actions@github.com commit -qm "feed health $(date -u +%FT%TZ)" || true
           git push -q
