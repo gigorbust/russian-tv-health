@@ -1,0 +1,22 @@
+name: Live TV feed health
+# Tests every RUSSIAN TV live channel feed every 6 h; publishes health.json here (public, so the site can read it).
+on:
+  schedule: [{cron: '17 */6 * * *'}]
+  workflow_dispatch:
+permissions: {contents: write}
+concurrency: {group: health, cancel-in-progress: false}
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          python3 health.py --selftest
+          curl -fsSL --max-time 30 -o /tmp/channels.json https://russiantv.georgegayl.com/live_tv/channels.json
+          [ -f health.json ] && cp health.json /tmp/prev.json || echo '{}' > /tmp/prev.json
+          python3 health.py /tmp/channels.json /tmp/prev.json health.json
+          git -c user.name=live-health-bot -c user.email=actions@github.com commit -qam "feed health $(date -u +%FT%TZ)" || true
+          git add health.json; git -c user.name=live-health-bot -c user.email=actions@github.com commit -qm "feed health $(date -u +%FT%TZ)" || true
+          git push -q
