@@ -21,107 +21,107 @@
    "last": "ok"
   },
   "ANTENNA2000sMovies.ru": {
-   "fails": 2,
-   "last": "TimeoutError"
+   "fails": 3,
+   "last": "http_502"
   },
   "ANTENNA70sMovies.ru": {
-   "fails": 2,
-   "last": "TimeoutError"
+   "fails": 3,
+   "last": "http_502"
   },
   "ANTENNA80sMovies.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 2,
+   "last": "http_502"
   },
   "ANTENNAActionComedy.ru": {
-   "fails": 2,
-   "last": "TimeoutError"
+   "fails": 3,
+   "last": "http_502"
   },
   "ANTENNAAdventure.ru": {
-   "fails": 2,
-   "last": "TimeoutError"
+   "fails": 3,
+   "last": "http_502"
   },
   "ANTENNAAmoral.ru": {
-   "fails": 2,
-   "last": "TimeoutError"
+   "fails": 3,
+   "last": "http_502"
   },
   "ANTENNAAnime.ru": {
-   "fails": 2,
-   "last": "TimeoutError"
+   "fails": 3,
+   "last": "http_502"
   },
   "ANTENNACartoons.ru": {
-   "fails": 2,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "ANTENNAChinaHongKong.ru": {
    "fails": 0,
    "last": "ok"
   },
   "ANTENNAComedy.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_502"
   },
   "ANTENNACrime.ru": {
-   "fails": 1,
-   "last": "http_502"
+   "fails": 0,
+   "last": "ok"
   },
   "ANTENNADisasterMovies.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 2,
+   "last": "http_502"
   },
   "ANTENNAEpicsLegends.ru": {
-   "fails": 2,
+   "fails": 3,
    "last": "http_502"
   },
   "ANTENNAFamily.ru": {
-   "fails": 2,
-   "last": "TimeoutError"
+   "fails": 3,
+   "last": "http_502"
   },
   "ANTENNAFantasy.ru": {
    "fails": 0,
    "last": "ok"
   },
   "ANTENNAGermanCinema.ru": {
-   "fails": 2,
-   "last": "TimeoutError"
+   "fails": 3,
+   "last": "http_502"
   },
   "ANTENNAHistoryMovies.ru": {
-   "fails": 2,
+   "fails": 3,
    "last": "http_502"
   },
   "ANTENNAHollywoodClassics.ru": {
-   "fails": 2,
-   "last": "TimeoutError"
+   "fails": 3,
+   "last": "http_502"
   },
   "ANTENNAHorror.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "ANTENNAHorrorComedy.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "ANTENNAKoreanCinema.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
-  },
-  "ANTENNAMartialArts.ru": {
    "fails": 1,
    "last": "http_502"
   },
-  "ANTENNANewReleases.ru": {
+  "ANTENNAHorrorComedy.ru": {
+   "fails": 1,
+   "last": "http_502"
+  },
+  "ANTENNAKoreanCinema.ru": {
+   "fails": 2,
+   "last": "http_502"
+  },
+  "ANTENNAMartialArts.ru": {
    "fails": 2,
    "last": "TimeoutError"
   },
-  "ANTENNANoir.ru": {
-   "fails": 1,
+  "ANTENNANewReleases.ru": {
+   "fails": 3,
    "last": "http_502"
+  },
+  "ANTENNANoir.ru": {
+   "fails": 2,
+   "last": "TimeoutError"
   },
   "AbazaTV.ru": {
    "fails": 0,
    "last": "ok"
   },
   "Afontovo.ru": {
-   "fails": 41,
+   "fails": 42,
    "last": "URLError"
   },
   "AngelTV.in": {
@@ -321,8 +321,8 @@
    "last": "ok"
   },
   "Enisey.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_503"
   },
   "Eurasia.ru": {
    "fails": 0,
@@ -421,7 +421,7 @@
    "last": "ok"
   },
   "Legendarnyy24.ru": {
-   "fails": 41,
+   "fails": 42,
    "last": "URLError"
   },
   "Leomax24.ru": {
@@ -457,7 +457,7 @@
    "last": "ok"
   },
   "Millet.ru": {
-   "fails": 41,
+   "fails": 42,
    "last": "URLError"
   },
   "Ministerstvoidey.ru": {
@@ -485,8 +485,8 @@
    "last": "ok"
   },
   "Muzhskoy.ru": {
-   "fails": 2,
-   "last": "InvalidURL"
+   "fails": 0,
+   "last": "ok"
   },
   "Muzyka1.ru": {
    "fails": 0,
@@ -557,7 +557,7 @@
    "last": "ok"
   },
   "PerviyKrymskiy.ru": {
-   "fails": 41,
+   "fails": 42,
    "last": "URLError"
   },
   "Prima.ru": {
@@ -565,8 +565,8 @@
    "last": "ok"
   },
   "ProBusiness.ru": {
-   "fails": 3,
-   "last": "http_403"
+   "fails": 0,
+   "last": "ok"
   },
   "Prodvizhenie.ru": {
    "fails": 0,
@@ -609,7 +609,7 @@
    "last": "ok"
   },
   "Rossiya1Vainah.ru": {
-   "fails": 22,
+   "fails": 23,
    "last": "URLError"
   },
   "Russia1.ru": {
@@ -669,7 +669,7 @@
    "last": "ok"
   },
   "Simferopol24.ru": {
-   "fails": 41,
+   "fails": 42,
    "last": "URLError"
   },
   "Simon.ua": {
@@ -737,8 +737,8 @@
    "last": "ok"
   },
   "Sportivnyy.ru": {
-   "fails": 1,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "StarCinema.ru": {
    "fails": 0,
@@ -761,7 +761,7 @@
    "last": "ok"
   },
   "TDK42.kz": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "TNVPlanet.ru": {
@@ -777,11 +777,11 @@
    "last": "ok"
   },
   "TVCentr.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_503"
   },
   "TVK.ru": {
-   "fails": 41,
+   "fails": 42,
    "last": "URLError"
   },
   "TVManaRusskiy.pt": {
@@ -881,7 +881,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-12T20:21:25Z",
+ "checked_at": "2026-12-12T21:05:18Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
