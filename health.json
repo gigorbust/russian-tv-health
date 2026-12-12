@@ -13,8 +13,8 @@
    "last": "ok"
   },
   "3ABNRussia.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "86.ru": {
    "fails": 0,
@@ -69,8 +69,8 @@
    "last": "ok"
   },
   "ANTENNAEpicsLegends.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "ANTENNAFamily.ru": {
    "fails": 0,
@@ -121,7 +121,7 @@
    "last": "ok"
   },
   "Afontovo.ru": {
-   "fails": 38,
+   "fails": 39,
    "last": "URLError"
   },
   "AngelTV.in": {
@@ -213,8 +213,8 @@
    "last": "ok"
   },
   "Channel8Novosibirsk.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_504"
   },
   "Channel9.il": {
    "fails": 0,
@@ -421,7 +421,7 @@
    "last": "ok"
   },
   "Legendarnyy24.ru": {
-   "fails": 38,
+   "fails": 39,
    "last": "URLError"
   },
   "Leomax24.ru": {
@@ -457,7 +457,7 @@
    "last": "ok"
   },
   "Millet.ru": {
-   "fails": 38,
+   "fails": 39,
    "last": "URLError"
   },
   "Ministerstvoidey.ru": {
@@ -485,8 +485,8 @@
    "last": "ok"
   },
   "Muzhskoy.ru": {
-   "fails": 4,
-   "last": "InvalidURL"
+   "fails": 0,
+   "last": "ok"
   },
   "Muzyka1.ru": {
    "fails": 0,
@@ -557,7 +557,7 @@
    "last": "ok"
   },
   "PerviyKrymskiy.ru": {
-   "fails": 38,
+   "fails": 39,
    "last": "URLError"
   },
   "Prima.ru": {
@@ -565,8 +565,8 @@
    "last": "ok"
   },
   "ProBusiness.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_403"
   },
   "Prodvizhenie.ru": {
    "fails": 0,
@@ -581,8 +581,8 @@
    "last": "ok"
   },
   "RBKTV.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "RTRPlaneta.ru": {
    "fails": 0,
@@ -593,8 +593,8 @@
    "last": "ok"
   },
   "RUTV.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_503"
   },
   "Radio1.ru": {
    "fails": 0,
@@ -609,7 +609,7 @@
    "last": "ok"
   },
   "Rossiya1Vainah.ru": {
-   "fails": 19,
+   "fails": 20,
    "last": "URLError"
   },
   "Russia1.ru": {
@@ -669,7 +669,7 @@
    "last": "ok"
   },
   "Simferopol24.ru": {
-   "fails": 38,
+   "fails": 39,
    "last": "URLError"
   },
   "Simon.ua": {
@@ -781,7 +781,7 @@
    "last": "ok"
   },
   "TVK.ru": {
-   "fails": 38,
+   "fails": 39,
    "last": "URLError"
   },
   "TVManaRusskiy.pt": {
@@ -881,7 +881,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-12T18:07:16Z",
+ "checked_at": "2026-12-12T18:49:33Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
