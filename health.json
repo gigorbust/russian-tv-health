@@ -101,8 +101,8 @@
    "last": "ok"
   },
   "ANTENNAKoreanCinema.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_502"
   },
   "ANTENNAMartialArts.ru": {
    "fails": 0,
@@ -121,7 +121,7 @@
    "last": "ok"
   },
   "Afontovo.ru": {
-   "fails": 16,
+   "fails": 17,
    "last": "URLError"
   },
   "AngelTV.in": {
@@ -213,7 +213,7 @@
    "last": "ok"
   },
   "Channel8Novosibirsk.ru": {
-   "fails": 4,
+   "fails": 5,
    "last": "http_503"
   },
   "Channel9.il": {
@@ -321,8 +321,8 @@
    "last": "ok"
   },
   "Enisey.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_503"
   },
   "Eurasia.ru": {
    "fails": 0,
@@ -385,8 +385,8 @@
    "last": "ok"
   },
   "KVNTV.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "Kavkaz24.ru": {
    "fails": 0,
@@ -421,7 +421,7 @@
    "last": "ok"
   },
   "Legendarnyy24.ru": {
-   "fails": 16,
+   "fails": 17,
    "last": "URLError"
   },
   "Leomax24.ru": {
@@ -457,7 +457,7 @@
    "last": "ok"
   },
   "Millet.ru": {
-   "fails": 16,
+   "fails": 17,
    "last": "URLError"
   },
   "Ministerstvoidey.ru": {
@@ -485,7 +485,7 @@
    "last": "ok"
   },
   "Muzhskoy.ru": {
-   "fails": 2,
+   "fails": 3,
    "last": "InvalidURL"
   },
   "Muzyka1.ru": {
@@ -505,7 +505,7 @@
    "last": "ok"
   },
   "NTM.ru": {
-   "fails": 4,
+   "fails": 5,
    "last": "http_503"
   },
   "NTS.ru": {
@@ -557,7 +557,7 @@
    "last": "ok"
   },
   "PerviyKrymskiy.ru": {
-   "fails": 16,
+   "fails": 17,
    "last": "URLError"
   },
   "Prima.ru": {
@@ -653,8 +653,8 @@
    "last": "ok"
   },
   "Sever.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "empty_media_playlist"
   },
   "ShoppingLive.ru": {
    "fails": 0,
@@ -669,7 +669,7 @@
    "last": "ok"
   },
   "Simferopol24.ru": {
-   "fails": 16,
+   "fails": 17,
    "last": "URLError"
   },
   "Simon.ua": {
@@ -737,8 +737,8 @@
    "last": "ok"
   },
   "Sportivnyy.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_503"
   },
   "StarCinema.ru": {
    "fails": 0,
@@ -781,7 +781,7 @@
    "last": "ok"
   },
   "TVK.ru": {
-   "fails": 16,
+   "fails": 17,
    "last": "URLError"
   },
   "TVManaRusskiy.pt": {
@@ -881,7 +881,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-12T01:38:27Z",
+ "checked_at": "2026-12-12T02:27:43Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
