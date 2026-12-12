@@ -53,8 +53,8 @@
    "last": "ok"
   },
   "ANTENNAChinaHongKong.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_502"
   },
   "ANTENNAComedy.ru": {
    "fails": 0,
@@ -121,7 +121,7 @@
    "last": "ok"
   },
   "Afontovo.ru": {
-   "fails": 35,
+   "fails": 36,
    "last": "URLError"
   },
   "AngelTV.in": {
@@ -225,80 +225,80 @@
    "last": "ok"
   },
   "CityEdenAutoGid.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenBirmaPlay.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenClassicMusic.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenKinoAction.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenKinoArt.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenKinoAsia.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenKinoDetektiv.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenKinoDok.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenKinoDrama.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenKinoFantastika.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenKinoKlassika.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenKinoKomediya.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenKinoMistika.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenMedZdrav.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenPlay.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenReceptyGurmana.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenSirtakiTV.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenTV.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenTeleNovella.ru": {
-   "fails": 2,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CurrentTimeTV.cz": {
    "fails": 0,
@@ -421,7 +421,7 @@
    "last": "ok"
   },
   "Legendarnyy24.ru": {
-   "fails": 35,
+   "fails": 36,
    "last": "URLError"
   },
   "Leomax24.ru": {
@@ -457,7 +457,7 @@
    "last": "ok"
   },
   "Millet.ru": {
-   "fails": 35,
+   "fails": 36,
    "last": "URLError"
   },
   "Ministerstvoidey.ru": {
@@ -485,7 +485,7 @@
    "last": "ok"
   },
   "Muzhskoy.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "InvalidURL"
   },
   "Muzyka1.ru": {
@@ -557,7 +557,7 @@
    "last": "ok"
   },
   "PerviyKrymskiy.ru": {
-   "fails": 35,
+   "fails": 36,
    "last": "URLError"
   },
   "Prima.ru": {
@@ -565,8 +565,8 @@
    "last": "ok"
   },
   "ProBusiness.ru": {
-   "fails": 1,
-   "last": "http_403"
+   "fails": 0,
+   "last": "ok"
   },
   "Prodvizhenie.ru": {
    "fails": 0,
@@ -609,7 +609,7 @@
    "last": "ok"
   },
   "Rossiya1Vainah.ru": {
-   "fails": 16,
+   "fails": 17,
    "last": "URLError"
   },
   "Russia1.ru": {
@@ -669,7 +669,7 @@
    "last": "ok"
   },
   "Simferopol24.ru": {
-   "fails": 35,
+   "fails": 36,
    "last": "URLError"
   },
   "Simon.ua": {
@@ -781,7 +781,7 @@
    "last": "ok"
   },
   "TVK.ru": {
-   "fails": 35,
+   "fails": 36,
    "last": "URLError"
   },
   "TVManaRusskiy.pt": {
@@ -797,8 +797,8 @@
    "last": "ok"
   },
   "TelekanalKrasnodar.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "Telplus.ru": {
    "fails": 0,
@@ -881,7 +881,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-12T15:49:08Z",
+ "checked_at": "2026-12-12T16:35:11Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
