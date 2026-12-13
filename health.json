@@ -13,8 +13,8 @@
    "last": "ok"
   },
   "3ABNRussia.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "86.ru": {
    "fails": 0,
@@ -117,11 +117,11 @@
    "last": "ok"
   },
   "AbazaTV.ru": {
-   "fails": 1,
-   "last": "URLError"
+   "fails": 0,
+   "last": "ok"
   },
   "Afontovo.ru": {
-   "fails": 74,
+   "fails": 75,
    "last": "URLError"
   },
   "AngelTV.in": {
@@ -145,20 +145,20 @@
    "last": "ok"
   },
   "AstrahanRuSport.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "AstrahanRuTV.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "BST.ru": {
    "fails": 0,
    "last": "ok"
   },
   "BabyTime.ru": {
-   "fails": 1,
-   "last": "RemoteDisconnected"
+   "fails": 0,
+   "last": "ok"
   },
   "Bashkortostan24.ru": {
    "fails": 0,
@@ -353,7 +353,7 @@
    "last": "ok"
   },
   "GovoritMoskva.ru": {
-   "fails": 2,
+   "fails": 3,
    "last": "TimeoutError"
   },
   "Groznyj.ru": {
@@ -409,8 +409,8 @@
    "last": "ok"
   },
   "KongressTV.ru": {
-   "fails": 1,
-   "last": "TimeoutError,TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "KulinarTV.ru": {
    "fails": 0,
@@ -421,7 +421,7 @@
    "last": "ok"
   },
   "Legendarnyy24.ru": {
-   "fails": 74,
+   "fails": 75,
    "last": "URLError"
   },
   "Leomax24.ru": {
@@ -457,7 +457,7 @@
    "last": "ok"
   },
   "Millet.ru": {
-   "fails": 74,
+   "fails": 75,
    "last": "URLError"
   },
   "Ministerstvoidey.ru": {
@@ -533,8 +533,8 @@
    "last": "ok"
   },
   "NovosilkyTV.ua": {
-   "fails": 6,
-   "last": "URLError"
+   "fails": 0,
+   "last": "ok"
   },
   "OTVPrim.ru": {
    "fails": 0,
@@ -557,7 +557,7 @@
    "last": "ok"
   },
   "PerviyKrymskiy.ru": {
-   "fails": 74,
+   "fails": 75,
    "last": "URLError"
   },
   "Prima.ru": {
@@ -565,7 +565,7 @@
    "last": "ok"
   },
   "ProBusiness.ru": {
-   "fails": 2,
+   "fails": 3,
    "last": "TimeoutError"
   },
   "Prodvizhenie.ru": {
@@ -581,8 +581,8 @@
    "last": "ok"
   },
   "RBKTV.ru": {
-   "fails": 2,
-   "last": "TimeoutError"
+   "fails": 3,
+   "last": "URLError"
   },
   "RTRPlaneta.ru": {
    "fails": 0,
@@ -609,7 +609,7 @@
    "last": "ok"
   },
   "Rossiya1Vainah.ru": {
-   "fails": 55,
+   "fails": 56,
    "last": "URLError"
   },
   "Russia1.ru": {
@@ -633,8 +633,8 @@
    "last": "ok"
   },
   "STV.by": {
-   "fails": 1,
-   "last": "URLError"
+   "fails": 0,
+   "last": "ok"
   },
   "Salyam.ru": {
    "fails": 0,
@@ -669,7 +669,7 @@
    "last": "ok"
   },
   "Simferopol24.ru": {
-   "fails": 74,
+   "fails": 75,
    "last": "URLError"
   },
   "Simon.ua": {
@@ -737,8 +737,8 @@
    "last": "ok"
   },
   "Sportivnyy.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "StarCinema.ru": {
    "fails": 0,
@@ -761,7 +761,7 @@
    "last": "ok"
   },
   "TDK42.kz": {
-   "fails": 24,
+   "fails": 25,
    "last": "http_503"
   },
   "TNVPlanet.ru": {
@@ -781,7 +781,7 @@
    "last": "ok"
   },
   "TVK.ru": {
-   "fails": 74,
+   "fails": 75,
    "last": "URLError"
   },
   "TVManaRusskiy.pt": {
@@ -793,8 +793,8 @@
    "last": "ok"
   },
   "TeleDom.ru": {
-   "fails": 1,
-   "last": "http_304"
+   "fails": 0,
+   "last": "ok"
   },
   "TelekanalKrasnodar.ru": {
    "fails": 0,
@@ -829,8 +829,8 @@
    "last": "ok"
   },
   "UniverTV.ru": {
-   "fails": 1,
-   "last": "URLError,TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "Ural24.ru": {
    "fails": 0,
@@ -881,7 +881,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-13T21:05:36Z",
+ "checked_at": "2026-12-13T21:48:54Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
