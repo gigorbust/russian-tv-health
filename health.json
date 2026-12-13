@@ -121,7 +121,7 @@
    "last": "ok"
   },
   "Afontovo.ru": {
-   "fails": 46,
+   "fails": 47,
    "last": "URLError"
   },
   "AngelTV.in": {
@@ -293,8 +293,8 @@
    "last": "ok"
   },
   "CityEdenTV.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_404"
   },
   "CityEdenTeleNovella.ru": {
    "fails": 0,
@@ -421,7 +421,7 @@
    "last": "ok"
   },
   "Legendarnyy24.ru": {
-   "fails": 46,
+   "fails": 47,
    "last": "URLError"
   },
   "Leomax24.ru": {
@@ -457,7 +457,7 @@
    "last": "ok"
   },
   "Millet.ru": {
-   "fails": 46,
+   "fails": 47,
    "last": "URLError"
   },
   "Ministerstvoidey.ru": {
@@ -485,8 +485,8 @@
    "last": "ok"
   },
   "Muzhskoy.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "InvalidURL"
   },
   "Muzyka1.ru": {
    "fails": 0,
@@ -557,7 +557,7 @@
    "last": "ok"
   },
   "PerviyKrymskiy.ru": {
-   "fails": 46,
+   "fails": 47,
    "last": "URLError"
   },
   "Prima.ru": {
@@ -609,7 +609,7 @@
    "last": "ok"
   },
   "Rossiya1Vainah.ru": {
-   "fails": 27,
+   "fails": 28,
    "last": "URLError"
   },
   "Russia1.ru": {
@@ -669,7 +669,7 @@
    "last": "ok"
   },
   "Simferopol24.ru": {
-   "fails": 46,
+   "fails": 47,
    "last": "URLError"
   },
   "Simon.ua": {
@@ -761,8 +761,8 @@
    "last": "ok"
   },
   "TDK42.kz": {
-   "fails": 6,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "TNVPlanet.ru": {
    "fails": 0,
@@ -781,7 +781,7 @@
    "last": "ok"
   },
   "TVK.ru": {
-   "fails": 46,
+   "fails": 47,
    "last": "URLError"
   },
   "TVManaRusskiy.pt": {
@@ -881,7 +881,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-13T00:14:34Z",
+ "checked_at": "2026-12-13T01:05:05Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
