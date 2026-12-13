@@ -13,8 +13,8 @@
    "last": "ok"
   },
   "3ABNRussia.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "86.ru": {
    "fails": 0,
@@ -121,7 +121,7 @@
    "last": "ok"
   },
   "Afontovo.ru": {
-   "fails": 75,
+   "fails": 76,
    "last": "URLError"
   },
   "AngelTV.in": {
@@ -353,8 +353,8 @@
    "last": "ok"
   },
   "GovoritMoskva.ru": {
-   "fails": 3,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "Groznyj.ru": {
    "fails": 0,
@@ -421,7 +421,7 @@
    "last": "ok"
   },
   "Legendarnyy24.ru": {
-   "fails": 75,
+   "fails": 76,
    "last": "URLError"
   },
   "Leomax24.ru": {
@@ -457,7 +457,7 @@
    "last": "ok"
   },
   "Millet.ru": {
-   "fails": 75,
+   "fails": 76,
    "last": "URLError"
   },
   "Ministerstvoidey.ru": {
@@ -557,7 +557,7 @@
    "last": "ok"
   },
   "PerviyKrymskiy.ru": {
-   "fails": 75,
+   "fails": 76,
    "last": "URLError"
   },
   "Prima.ru": {
@@ -565,8 +565,8 @@
    "last": "ok"
   },
   "ProBusiness.ru": {
-   "fails": 3,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "Prodvizhenie.ru": {
    "fails": 0,
@@ -581,8 +581,8 @@
    "last": "ok"
   },
   "RBKTV.ru": {
-   "fails": 3,
-   "last": "URLError"
+   "fails": 0,
+   "last": "ok"
   },
   "RTRPlaneta.ru": {
    "fails": 0,
@@ -609,7 +609,7 @@
    "last": "ok"
   },
   "Rossiya1Vainah.ru": {
-   "fails": 56,
+   "fails": 57,
    "last": "URLError"
   },
   "Russia1.ru": {
@@ -669,7 +669,7 @@
    "last": "ok"
   },
   "Simferopol24.ru": {
-   "fails": 75,
+   "fails": 76,
    "last": "URLError"
   },
   "Simon.ua": {
@@ -761,7 +761,7 @@
    "last": "ok"
   },
   "TDK42.kz": {
-   "fails": 25,
+   "fails": 26,
    "last": "http_503"
   },
   "TNVPlanet.ru": {
@@ -781,7 +781,7 @@
    "last": "ok"
   },
   "TVK.ru": {
-   "fails": 75,
+   "fails": 76,
    "last": "URLError"
   },
   "TVManaRusskiy.pt": {
@@ -793,8 +793,8 @@
    "last": "ok"
   },
   "TeleDom.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_304"
   },
   "TelekanalKrasnodar.ru": {
    "fails": 0,
@@ -837,8 +837,8 @@
    "last": "ok"
   },
   "VIVARussia.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_404"
   },
   "VestiFM.ru": {
    "fails": 0,
@@ -881,7 +881,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-13T21:48:54Z",
+ "checked_at": "2026-12-13T22:33:55Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
