@@ -121,7 +121,7 @@
    "last": "ok"
   },
   "Afontovo.ru": {
-   "fails": 67,
+   "fails": 68,
    "last": "URLError"
   },
   "AngelTV.in": {
@@ -353,8 +353,8 @@
    "last": "ok"
   },
   "GovoritMoskva.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "Groznyj.ru": {
    "fails": 0,
@@ -409,8 +409,8 @@
    "last": "ok"
   },
   "KongressTV.ru": {
-   "fails": 1,
-   "last": "http_503,TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "KulinarTV.ru": {
    "fails": 0,
@@ -421,7 +421,7 @@
    "last": "ok"
   },
   "Legendarnyy24.ru": {
-   "fails": 67,
+   "fails": 68,
    "last": "URLError"
   },
   "Leomax24.ru": {
@@ -457,7 +457,7 @@
    "last": "ok"
   },
   "Millet.ru": {
-   "fails": 67,
+   "fails": 68,
    "last": "URLError"
   },
   "Ministerstvoidey.ru": {
@@ -557,16 +557,16 @@
    "last": "ok"
   },
   "PerviyKrymskiy.ru": {
-   "fails": 67,
+   "fails": 68,
    "last": "URLError"
   },
   "Prima.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 2,
+   "last": "http_504"
   },
   "ProBusiness.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "Prodvizhenie.ru": {
    "fails": 0,
@@ -581,8 +581,8 @@
    "last": "ok"
   },
   "RBKTV.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "RTRPlaneta.ru": {
    "fails": 0,
@@ -609,7 +609,7 @@
    "last": "ok"
   },
   "Rossiya1Vainah.ru": {
-   "fails": 48,
+   "fails": 49,
    "last": "URLError"
   },
   "Russia1.ru": {
@@ -629,8 +629,8 @@
    "last": "ok"
   },
   "S1.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "URLError"
   },
   "STV.by": {
    "fails": 0,
@@ -669,7 +669,7 @@
    "last": "ok"
   },
   "Simferopol24.ru": {
-   "fails": 67,
+   "fails": 68,
    "last": "URLError"
   },
   "Simon.ua": {
@@ -737,8 +737,8 @@
    "last": "ok"
   },
   "Sportivnyy.ru": {
-   "fails": 1,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "StarCinema.ru": {
    "fails": 0,
@@ -761,7 +761,7 @@
    "last": "ok"
   },
   "TDK42.kz": {
-   "fails": 17,
+   "fails": 18,
    "last": "http_503"
   },
   "TNVPlanet.ru": {
@@ -781,7 +781,7 @@
    "last": "ok"
   },
   "TVK.ru": {
-   "fails": 67,
+   "fails": 68,
    "last": "URLError"
   },
   "TVManaRusskiy.pt": {
@@ -881,7 +881,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-13T15:49:07Z",
+ "checked_at": "2026-12-13T16:35:11Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
