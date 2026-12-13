@@ -1,0 +1,13 @@
+name: imac-job
+on:
+  push:
+    branches: [imac-jobs]
+jobs:
+  done:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          MSG: ${{ github.event.head_commit.message }}
+        run: |
+          echo "$MSG"
+          echo "$MSG" | grep -q ' exit=0 '
