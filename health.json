@@ -1,8 +1,8 @@
 {
  "ch": {
   "2x2.ru": {
-   "fails": 1,
-   "last": "http_504"
+   "fails": 0,
+   "last": "ok"
   },
   "360.ru": {
    "fails": 0,
@@ -121,7 +121,7 @@
    "last": "ok"
   },
   "Afontovo.ru": {
-   "fails": 92,
+   "fails": 93,
    "last": "URLError"
   },
   "AngelTV.in": {
@@ -293,7 +293,7 @@
    "last": "ok"
   },
   "CityEdenTV.ru": {
-   "fails": 5,
+   "fails": 6,
    "last": "http_503"
   },
   "CityEdenTeleNovella.ru": {
@@ -421,7 +421,7 @@
    "last": "ok"
   },
   "Legendarnyy24.ru": {
-   "fails": 92,
+   "fails": 93,
    "last": "URLError"
   },
   "Leomax24.ru": {
@@ -437,8 +437,8 @@
    "last": "ok"
   },
   "MMATVcom.ru": {
-   "fails": 1,
-   "last": "http_404"
+   "fails": 0,
+   "last": "ok"
   },
   "MTRK.kz": {
    "fails": 0,
@@ -457,7 +457,7 @@
    "last": "ok"
   },
   "Millet.ru": {
-   "fails": 92,
+   "fails": 93,
    "last": "URLError"
   },
   "Ministerstvoidey.ru": {
@@ -485,8 +485,8 @@
    "last": "ok"
   },
   "Muzhskoy.ru": {
-   "fails": 1,
-   "last": "InvalidURL"
+   "fails": 0,
+   "last": "ok"
   },
   "Muzyka1.ru": {
    "fails": 0,
@@ -525,16 +525,16 @@
    "last": "ok"
   },
   "NikaTV.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "NizhniyNovgorod24.ru": {
    "fails": 0,
    "last": "ok"
   },
   "NovosilkyTV.ua": {
-   "fails": 6,
-   "last": "URLError"
+   "fails": 0,
+   "last": "ok"
   },
   "OTVPrim.ru": {
    "fails": 0,
@@ -557,12 +557,12 @@
    "last": "ok"
   },
   "PerviyKrymskiy.ru": {
-   "fails": 92,
+   "fails": 93,
    "last": "URLError"
   },
   "Prima.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "ProBusiness.ru": {
    "fails": 0,
@@ -609,7 +609,7 @@
    "last": "ok"
   },
   "Rossiya1Vainah.ru": {
-   "fails": 73,
+   "fails": 74,
    "last": "URLError"
   },
   "Russia1.ru": {
@@ -669,7 +669,7 @@
    "last": "ok"
   },
   "Simferopol24.ru": {
-   "fails": 92,
+   "fails": 93,
    "last": "URLError"
   },
   "Simon.ua": {
@@ -781,7 +781,7 @@
    "last": "ok"
   },
   "TVK.ru": {
-   "fails": 92,
+   "fails": 93,
    "last": "URLError"
   },
   "TVManaRusskiy.pt": {
@@ -825,19 +825,19 @@
    "last": "ok"
   },
   "Ulytau.kz": {
-   "fails": 3,
-   "last": "URLError"
+   "fails": 0,
+   "last": "ok"
   },
   "UniverTV.ru": {
-   "fails": 1,
-   "last": "URLError,URLError"
+   "fails": 0,
+   "last": "ok"
   },
   "Ural24.ru": {
    "fails": 0,
    "last": "ok"
   },
   "VIVARussia.ru": {
-   "fails": 17,
+   "fails": 18,
    "last": "http_404"
   },
   "VestiFM.ru": {
@@ -881,7 +881,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-14T10:36:24Z",
+ "checked_at": "2026-12-14T11:23:40Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
