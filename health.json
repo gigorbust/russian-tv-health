@@ -120,10 +120,6 @@
    "fails": 0,
    "last": "ok"
   },
-  "Afontovo.ru": {
-   "fails": 117,
-   "last": "URLError"
-  },
   "AngelTV.in": {
    "fails": 0,
    "last": "ok"
@@ -137,10 +133,6 @@
    "last": "ok"
   },
   "Arktika24.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Astrahan24.ru": {
    "fails": 0,
    "last": "ok"
   },
@@ -176,10 +168,6 @@
    "fails": 0,
    "last": "ok"
   },
-  "Belarus3.by": {
-   "fails": 0,
-   "last": "ok"
-  },
   "Belarus4.by": {
    "fails": 0,
    "last": "ok"
@@ -208,13 +196,9 @@
    "fails": 0,
    "last": "ok"
   },
-  "Channel8.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
   "Channel8Novosibirsk.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "Channel9.il": {
    "fails": 0,
@@ -237,7 +221,7 @@
    "last": "ok"
   },
   "CityEdenKinoAction.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenKinoArt.ru": {
@@ -293,11 +277,7 @@
    "last": "ok"
   },
   "CityEdenTV.ru": {
-   "fails": 2,
-   "last": "http_503"
-  },
-  "CityEdenTeleNovella.ru": {
-   "fails": 13,
+   "fails": 3,
    "last": "http_503"
   },
   "CurrentTimeTV.cz": {
@@ -349,10 +329,6 @@
    "last": "ok"
   },
   "Friday.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "GovoritMoskva.ru": {
    "fails": 0,
    "last": "ok"
   },
@@ -420,10 +396,6 @@
    "fails": 0,
    "last": "ok"
   },
-  "Legendarnyy24.ru": {
-   "fails": 117,
-   "last": "URLError"
-  },
   "Leomax24.ru": {
    "fails": 0,
    "last": "ok"
@@ -455,10 +427,6 @@
   "ManaTserkovOnlayn.pt": {
    "fails": 0,
    "last": "ok"
-  },
-  "Millet.ru": {
-   "fails": 117,
-   "last": "URLError"
   },
   "Ministerstvoidey.ru": {
    "fails": 0,
@@ -545,8 +513,8 @@
    "last": "ok"
   },
   "OtkritiymirZdorove.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_404"
   },
   "PatefonaTV.il": {
    "fails": 0,
@@ -555,10 +523,6 @@
   "PerviyInformationniy.by": {
    "fails": 0,
    "last": "ok"
-  },
-  "PerviyKrymskiy.ru": {
-   "fails": 117,
-   "last": "URLError"
   },
   "Prima.ru": {
    "fails": 0,
@@ -596,21 +560,9 @@
    "fails": 0,
    "last": "ok"
   },
-  "Radio1.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "RadioRossii.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
   "RadostMoya.ru": {
    "fails": 0,
    "last": "ok"
-  },
-  "Rossiya1Vainah.ru": {
-   "fails": 98,
-   "last": "URLError"
   },
   "Russia1.ru": {
    "fails": 0,
@@ -668,15 +620,7 @@
    "fails": 0,
    "last": "ok"
   },
-  "Simferopol24.ru": {
-   "fails": 117,
-   "last": "URLError"
-  },
   "Simon.ua": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "SmileTV.ru": {
    "fails": 0,
    "last": "ok"
   },
@@ -740,14 +684,6 @@
    "fails": 0,
    "last": "ok"
   },
-  "StarCinema.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "StranaFM.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
   "Subbota.ru": {
    "fails": 0,
    "last": "ok"
@@ -759,10 +695,6 @@
   "SvoyoTV.ru": {
    "fails": 0,
    "last": "ok"
-  },
-  "TDK42.kz": {
-   "fails": 5,
-   "last": "http_503"
   },
   "TNVPlanet.ru": {
    "fails": 0,
@@ -780,12 +712,8 @@
    "fails": 0,
    "last": "ok"
   },
-  "TVK.ru": {
-   "fails": 117,
-   "last": "URLError"
-  },
   "TVManaRusskiy.pt": {
-   "fails": 2,
+   "fails": 3,
    "last": "TimeoutError"
   },
   "TVRain.nl": {
@@ -812,10 +740,6 @@
    "fails": 0,
    "last": "ok"
   },
-  "TraceSportStars.fr": {
-   "fails": 0,
-   "last": "ok"
-  },
   "U.ru": {
    "fails": 0,
    "last": "ok"
@@ -837,14 +761,6 @@
    "last": "ok"
   },
   "VIVARussia.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "VestiFM.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Vitebsk.by": {
    "fails": 0,
    "last": "ok"
   },
@@ -881,7 +797,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-15T05:24:56Z",
+ "checked_at": "2026-12-15T06:10:00Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
