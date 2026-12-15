@@ -209,75 +209,75 @@
    "last": "ok"
   },
   "CityEdenAutoGid.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenBirmaPlay.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenClassicMusic.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenKinoAction.ru": {
-   "fails": 13,
+   "fails": 14,
    "last": "http_503"
   },
   "CityEdenKinoArt.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenKinoAsia.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenKinoDetektiv.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenKinoDok.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenKinoDrama.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenKinoFantastika.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenKinoKlassika.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenKinoKomediya.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenKinoMistika.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenMedZdrav.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenPlay.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenReceptyGurmana.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenSirtakiTV.ru": {
-   "fails": 1,
+   "fails": 2,
    "last": "http_503"
   },
   "CityEdenTV.ru": {
-   "fails": 8,
+   "fails": 9,
    "last": "http_503"
   },
   "CurrentTimeTV.cz": {
@@ -453,8 +453,8 @@
    "last": "ok"
   },
   "Muzhskoy.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "InvalidURL"
   },
   "Muzyka1.ru": {
    "fails": 0,
@@ -513,7 +513,7 @@
    "last": "ok"
   },
   "OtkritiymirZdorove.ru": {
-   "fails": 6,
+   "fails": 7,
    "last": "http_404"
   },
   "PatefonaTV.il": {
@@ -529,8 +529,8 @@
    "last": "ok"
   },
   "ProBusiness.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "Prodvizhenie.ru": {
    "fails": 0,
@@ -545,8 +545,8 @@
    "last": "ok"
   },
   "RBKTV.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "RTRPlaneta.ru": {
    "fails": 0,
@@ -797,7 +797,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-15T09:50:09Z",
+ "checked_at": "2026-12-15T10:36:16Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
