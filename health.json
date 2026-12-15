@@ -25,8 +25,8 @@
    "last": "ok"
   },
   "ANTENNA70sMovies.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "ANTENNA80sMovies.ru": {
    "fails": 0,
@@ -57,8 +57,8 @@
    "last": "ok"
   },
   "ANTENNAComedy.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "ANTENNACrime.ru": {
    "fails": 0,
@@ -89,8 +89,8 @@
    "last": "ok"
   },
   "ANTENNAHollywoodClassics.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "ANTENNAHorror.ru": {
    "fails": 0,
@@ -101,8 +101,8 @@
    "last": "ok"
   },
   "ANTENNAKoreanCinema.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_502"
   },
   "ANTENNAMartialArts.ru": {
    "fails": 0,
@@ -197,8 +197,8 @@
    "last": "ok"
   },
   "Channel8Novosibirsk.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "Channel9.il": {
    "fails": 0,
@@ -209,75 +209,75 @@
    "last": "ok"
   },
   "CityEdenAutoGid.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenBirmaPlay.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenClassicMusic.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenKinoAction.ru": {
-   "fails": 19,
+   "fails": 20,
    "last": "http_503"
   },
   "CityEdenKinoArt.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenKinoAsia.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenKinoDetektiv.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenKinoDok.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenKinoDrama.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenKinoFantastika.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenKinoKlassika.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenKinoKomediya.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenKinoMistika.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenMedZdrav.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenPlay.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenReceptyGurmana.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenSirtakiTV.ru": {
-   "fails": 7,
+   "fails": 8,
    "last": "http_503"
   },
   "CityEdenTV.ru": {
-   "fails": 14,
+   "fails": 15,
    "last": "http_503"
   },
   "CurrentTimeTV.cz": {
@@ -449,11 +449,11 @@
    "last": "ok"
   },
   "MuzSoyuz.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "Muzhskoy.ru": {
-   "fails": 6,
+   "fails": 7,
    "last": "InvalidURL"
   },
   "Muzyka1.ru": {
@@ -513,7 +513,7 @@
    "last": "ok"
   },
   "OtkritiymirZdorove.ru": {
-   "fails": 12,
+   "fails": 13,
    "last": "http_404"
   },
   "PatefonaTV.il": {
@@ -745,8 +745,8 @@
    "last": "ok"
   },
   "UgraTV.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "Ulytau.kz": {
    "fails": 0,
@@ -797,7 +797,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-15T14:24:35Z",
+ "checked_at": "2026-12-15T15:06:23Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
