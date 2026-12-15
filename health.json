@@ -5,12 +5,12 @@
    "last": "ok"
   },
   "360.ru": {
-   "fails": 1,
-   "last": "URLError"
+   "fails": 0,
+   "last": "ok"
   },
   "360News.ru": {
-   "fails": 1,
-   "last": "URLError"
+   "fails": 0,
+   "last": "ok"
   },
   "3ABNRussia.ru": {
    "fails": 0,
@@ -37,8 +37,8 @@
    "last": "ok"
   },
   "ANTENNAAdventure.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "ANTENNAAmoral.ru": {
    "fails": 0,
@@ -49,16 +49,16 @@
    "last": "ok"
   },
   "ANTENNACartoons.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "ANTENNAChinaHongKong.ru": {
    "fails": 0,
    "last": "ok"
   },
   "ANTENNAComedy.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "ANTENNACrime.ru": {
    "fails": 0,
@@ -77,8 +77,8 @@
    "last": "ok"
   },
   "ANTENNAFantasy.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "ANTENNAGermanCinema.ru": {
    "fails": 0,
@@ -137,8 +137,8 @@
    "last": "ok"
   },
   "AstrahanRuSport.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "RemoteDisconnected"
   },
   "AstrahanRuTV.ru": {
    "fails": 0,
@@ -209,75 +209,75 @@
    "last": "ok"
   },
   "CityEdenAutoGid.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenBirmaPlay.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenClassicMusic.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenKinoAction.ru": {
-   "fails": 22,
+   "fails": 23,
    "last": "http_503"
   },
   "CityEdenKinoArt.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenKinoAsia.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenKinoDetektiv.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenKinoDok.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenKinoDrama.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenKinoFantastika.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenKinoKlassika.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenKinoKomediya.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenKinoMistika.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenMedZdrav.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenPlay.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenReceptyGurmana.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenSirtakiTV.ru": {
-   "fails": 10,
+   "fails": 11,
    "last": "http_503"
   },
   "CityEdenTV.ru": {
-   "fails": 17,
+   "fails": 18,
    "last": "http_503"
   },
   "CurrentTimeTV.cz": {
@@ -453,8 +453,8 @@
    "last": "ok"
   },
   "Muzhskoy.ru": {
-   "fails": 1,
-   "last": "InvalidURL"
+   "fails": 0,
+   "last": "ok"
   },
   "Muzyka1.ru": {
    "fails": 0,
@@ -513,7 +513,7 @@
    "last": "ok"
   },
   "OtkritiymirZdorove.ru": {
-   "fails": 15,
+   "fails": 16,
    "last": "http_404"
   },
   "PatefonaTV.il": {
@@ -529,8 +529,8 @@
    "last": "ok"
   },
   "ProBusiness.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "Prodvizhenie.ru": {
    "fails": 0,
@@ -545,8 +545,8 @@
    "last": "ok"
   },
   "RBKTV.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "RTRPlaneta.ru": {
    "fails": 0,
@@ -721,8 +721,8 @@
    "last": "ok"
   },
   "TeleDom.ru": {
-   "fails": 1,
-   "last": "http_304"
+   "fails": 0,
+   "last": "ok"
   },
   "TelekanalKrasnodar.ru": {
    "fails": 0,
@@ -797,7 +797,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-15T16:39:27Z",
+ "checked_at": "2026-12-15T17:22:06Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
