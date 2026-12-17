@@ -157,15 +157,15 @@
    "last": "ok"
   },
   "Belarus1.by": {
-   "fails": 35,
+   "fails": 36,
    "last": "RemoteDisconnected,RemoteDisconnected"
   },
   "Belarus2.by": {
-   "fails": 35,
+   "fails": 36,
    "last": "RemoteDisconnected"
   },
   "Belarus24.by": {
-   "fails": 35,
+   "fails": 36,
    "last": "RemoteDisconnected"
   },
   "Belarus4.by": {
@@ -173,7 +173,7 @@
    "last": "ok"
   },
   "Belarus5.by": {
-   "fails": 35,
+   "fails": 36,
    "last": "RemoteDisconnected"
   },
   "Belgorod24.ru": {
@@ -249,8 +249,8 @@
    "last": "ok"
   },
   "CityEdenKinoKlassika.ru": {
-   "fails": 69,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "CityEdenKinoKomediya.ru": {
    "fails": 0,
@@ -277,7 +277,7 @@
    "last": "ok"
   },
   "CityEdenTV.ru": {
-   "fails": 76,
+   "fails": 77,
    "last": "http_503"
   },
   "CurrentTimeTV.cz": {
@@ -453,8 +453,8 @@
    "last": "ok"
   },
   "Muzhskoy.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "InvalidURL"
   },
   "Muzyka1.ru": {
    "fails": 0,
@@ -501,7 +501,7 @@
    "last": "ok"
   },
   "NovosilkyTV.ua": {
-   "fails": 12,
+   "fails": 13,
    "last": "http_404"
   },
   "OTVPrim.ru": {
@@ -521,7 +521,7 @@
    "last": "ok"
   },
   "PerviyInformationniy.by": {
-   "fails": 35,
+   "fails": 36,
    "last": "RemoteDisconnected"
   },
   "Prima.ru": {
@@ -529,8 +529,8 @@
    "last": "ok"
   },
   "ProBusiness.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "Prodvizhenie.ru": {
    "fails": 0,
@@ -545,8 +545,8 @@
    "last": "ok"
   },
   "RBKTV.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "RTRPlaneta.ru": {
    "fails": 0,
@@ -753,8 +753,8 @@
    "last": "ok"
   },
   "UniverTV.ru": {
-   "fails": 13,
-   "last": "URLError,URLError"
+   "fails": 0,
+   "last": "ok"
   },
   "Ural24.ru": {
    "fails": 0,
@@ -797,7 +797,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-17T13:33:51Z",
+ "checked_at": "2026-12-17T14:19:28Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
