@@ -157,15 +157,15 @@
    "last": "ok"
   },
   "Belarus1.by": {
-   "fails": 25,
+   "fails": 26,
    "last": "RemoteDisconnected,RemoteDisconnected"
   },
   "Belarus2.by": {
-   "fails": 25,
+   "fails": 26,
    "last": "RemoteDisconnected"
   },
   "Belarus24.by": {
-   "fails": 25,
+   "fails": 26,
    "last": "RemoteDisconnected"
   },
   "Belarus4.by": {
@@ -173,7 +173,7 @@
    "last": "ok"
   },
   "Belarus5.by": {
-   "fails": 25,
+   "fails": 26,
    "last": "RemoteDisconnected"
   },
   "Belgorod24.ru": {
@@ -249,7 +249,7 @@
    "last": "ok"
   },
   "CityEdenKinoKlassika.ru": {
-   "fails": 59,
+   "fails": 60,
    "last": "http_503"
   },
   "CityEdenKinoKomediya.ru": {
@@ -277,7 +277,7 @@
    "last": "ok"
   },
   "CityEdenTV.ru": {
-   "fails": 66,
+   "fails": 67,
    "last": "http_503"
   },
   "CurrentTimeTV.cz": {
@@ -301,8 +301,8 @@
    "last": "ok"
   },
   "Enisey.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "Eurasia.ru": {
    "fails": 0,
@@ -345,8 +345,8 @@
    "last": "ok"
   },
   "HuzurTV.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "Ingushetia.ru": {
    "fails": 0,
@@ -501,8 +501,8 @@
    "last": "ok"
   },
   "NovosilkyTV.ua": {
-   "fails": 2,
-   "last": "http_404"
+   "fails": 3,
+   "last": "URLError"
   },
   "OTVPrim.ru": {
    "fails": 0,
@@ -513,7 +513,7 @@
    "last": "ok"
   },
   "OtkritiymirZdorove.ru": {
-   "fails": 64,
+   "fails": 65,
    "last": "http_404"
   },
   "PatefonaTV.il": {
@@ -521,7 +521,7 @@
    "last": "ok"
   },
   "PerviyInformationniy.by": {
-   "fails": 25,
+   "fails": 26,
    "last": "RemoteDisconnected"
   },
   "Prima.ru": {
@@ -753,7 +753,7 @@
    "last": "ok"
   },
   "UniverTV.ru": {
-   "fails": 3,
+   "fails": 4,
    "last": "URLError,URLError"
   },
   "Ural24.ru": {
@@ -797,7 +797,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-17T06:08:01Z",
+ "checked_at": "2026-12-17T06:47:48Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
