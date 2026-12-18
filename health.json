@@ -125,8 +125,8 @@
    "last": "ok"
   },
   "ApsuaTV.ge": {
-   "fails": 1,
-   "last": "http_503"
+   "fails": 0,
+   "last": "ok"
   },
   "Arkhyz24.ru": {
    "fails": 0,
@@ -157,15 +157,15 @@
    "last": "ok"
   },
   "Belarus1.by": {
-   "fails": 56,
+   "fails": 57,
    "last": "RemoteDisconnected,RemoteDisconnected"
   },
   "Belarus2.by": {
-   "fails": 56,
+   "fails": 57,
    "last": "RemoteDisconnected"
   },
   "Belarus24.by": {
-   "fails": 56,
+   "fails": 57,
    "last": "RemoteDisconnected"
   },
   "Belarus4.by": {
@@ -173,7 +173,7 @@
    "last": "ok"
   },
   "Belarus5.by": {
-   "fails": 56,
+   "fails": 57,
    "last": "RemoteDisconnected"
   },
   "Belgorod24.ru": {
@@ -277,7 +277,7 @@
    "last": "ok"
   },
   "CityEdenTV.ru": {
-   "fails": 97,
+   "fails": 98,
    "last": "http_503"
   },
   "CurrentTimeTV.cz": {
@@ -409,7 +409,7 @@
    "last": "ok"
   },
   "MMATVcom.ru": {
-   "fails": 16,
+   "fails": 17,
    "last": "http_404"
   },
   "MTRK.kz": {
@@ -453,8 +453,8 @@
    "last": "ok"
   },
   "Muzhskoy.ru": {
-   "fails": 1,
-   "last": "InvalidURL"
+   "fails": 0,
+   "last": "ok"
   },
   "Muzyka1.ru": {
    "fails": 0,
@@ -501,7 +501,7 @@
    "last": "ok"
   },
   "NovosilkyTV.ua": {
-   "fails": 33,
+   "fails": 34,
    "last": "http_404"
   },
   "OTVPrim.ru": {
@@ -521,7 +521,7 @@
    "last": "ok"
   },
   "PerviyInformationniy.by": {
-   "fails": 56,
+   "fails": 57,
    "last": "RemoteDisconnected"
   },
   "Prima.ru": {
@@ -721,8 +721,8 @@
    "last": "ok"
   },
   "TeleDom.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "http_304"
   },
   "TelekanalKrasnodar.ru": {
    "fails": 0,
@@ -745,8 +745,8 @@
    "last": "ok"
   },
   "UgraTV.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "Ulytau.kz": {
    "fails": 0,
@@ -797,7 +797,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-18T05:19:13Z",
+ "checked_at": "2026-12-18T06:07:25Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
