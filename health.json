@@ -157,15 +157,15 @@
    "last": "ok"
   },
   "Belarus1.by": {
-   "fails": 57,
+   "fails": 58,
    "last": "RemoteDisconnected,RemoteDisconnected"
   },
   "Belarus2.by": {
-   "fails": 57,
+   "fails": 58,
    "last": "RemoteDisconnected"
   },
   "Belarus24.by": {
-   "fails": 57,
+   "fails": 58,
    "last": "RemoteDisconnected"
   },
   "Belarus4.by": {
@@ -173,7 +173,7 @@
    "last": "ok"
   },
   "Belarus5.by": {
-   "fails": 57,
+   "fails": 58,
    "last": "RemoteDisconnected"
   },
   "Belgorod24.ru": {
@@ -277,7 +277,7 @@
    "last": "ok"
   },
   "CityEdenTV.ru": {
-   "fails": 98,
+   "fails": 99,
    "last": "http_503"
   },
   "CurrentTimeTV.cz": {
@@ -409,7 +409,7 @@
    "last": "ok"
   },
   "MMATVcom.ru": {
-   "fails": 17,
+   "fails": 18,
    "last": "http_404"
   },
   "MTRK.kz": {
@@ -453,8 +453,8 @@
    "last": "ok"
   },
   "Muzhskoy.ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "InvalidURL"
   },
   "Muzyka1.ru": {
    "fails": 0,
@@ -501,8 +501,8 @@
    "last": "ok"
   },
   "NovosilkyTV.ua": {
-   "fails": 34,
-   "last": "http_404"
+   "fails": 35,
+   "last": "URLError"
   },
   "OTVPrim.ru": {
    "fails": 0,
@@ -521,7 +521,7 @@
    "last": "ok"
   },
   "PerviyInformationniy.by": {
-   "fails": 57,
+   "fails": 58,
    "last": "RemoteDisconnected"
   },
   "Prima.ru": {
@@ -721,8 +721,8 @@
    "last": "ok"
   },
   "TeleDom.ru": {
-   "fails": 1,
-   "last": "http_304"
+   "fails": 0,
+   "last": "ok"
   },
   "TelekanalKrasnodar.ru": {
    "fails": 0,
@@ -797,7 +797,7 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-18T06:07:25Z",
+ "checked_at": "2026-12-18T06:50:33Z",
  "euronewsrussian-fr": {
   "fails": 99,
   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
