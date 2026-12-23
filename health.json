@@ -1,805 +1,670 @@
 {
  "ch": {
-  "2x2.ru": {
+  "2x2-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "360.ru": {
+  "360-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "360News.ru": {
+  "3abnrussia-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "3ABNRussia.ru": {
+  "86-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "86.ru": {
+  "angeltv-in": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNA2000sMovies.ru": {
+  "antenna2000smovies-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNA70sMovies.ru": {
+  "antenna70smovies-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNA80sMovies.ru": {
+  "antenna80smovies-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAActionComedy.ru": {
+  "antennaactioncomedy-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAAdventure.ru": {
+  "antennaadventure-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAAmoral.ru": {
+  "antennaamoral-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAAnime.ru": {
+  "antennaanime-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNACartoons.ru": {
+  "antennacartoons-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAChinaHongKong.ru": {
+  "antennachinahongkong-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAComedy.ru": {
+  "antennacomedy-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNACrime.ru": {
+  "antennacrime-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNADisasterMovies.ru": {
+  "antennadisastermovies-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAEpicsLegends.ru": {
+  "antennaepicslegends-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAFamily.ru": {
+  "antennafamily-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAFantasy.ru": {
+  "antennafantasy-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAGermanCinema.ru": {
+  "antennagermancinema-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAHistoryMovies.ru": {
+  "antennahistorymovies-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAHollywoodClassics.ru": {
+  "antennahollywoodclassics-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAHorror.ru": {
+  "antennahorror-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAHorrorComedy.ru": {
+  "antennahorrorcomedy-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAKoreanCinema.ru": {
+  "antennakoreancinema-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNAMartialArts.ru": {
+  "antennamartialarts-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNANewReleases.ru": {
+  "antennanewreleases-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ANTENNANoir.ru": {
+  "antennanoir-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "AbazaTV.ru": {
+  "apsuatv-ge": {
    "fails": 0,
    "last": "ok"
   },
-  "AngelTV.in": {
+  "arkhyz24-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ApsuaTV.ge": {
+  "arktika24-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Arkhyz24.ru": {
+  "astrahanrusport-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Arktika24.ru": {
+  "astrahanrutv-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "AstrahanRuSport.ru": {
+  "babytime-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "AstrahanRuTV.ru": {
+  "bashkortostan24-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "BST.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "BabyTime.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Bashkortostan24.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Belarus1.by": {
-   "fails": 62,
-   "last": "RemoteDisconnected,RemoteDisconnected"
-  },
-  "Belarus2.by": {
-   "fails": 62,
-   "last": "RemoteDisconnected"
-  },
-  "Belarus24.by": {
-   "fails": 62,
-   "last": "RemoteDisconnected"
-  },
-  "Belarus4.by": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Belarus5.by": {
-   "fails": 62,
-   "last": "RemoteDisconnected"
-  },
-  "Belgorod24.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "CGTNRussian.cn": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Carousel.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Channel12.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Channel5International.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Channel8Novosibirsk.ru": {
+  "belarus1-by": {
    "fails": 1,
-   "last": "TimeoutError"
+   "last": "RemoteDisconnected"
   },
-  "Channel9.il": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "ChassePeche.fr": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "CityEdenAutoGid.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenBirmaPlay.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenClassicMusic.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenKinoAction.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenKinoArt.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenKinoAsia.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenKinoDetektiv.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenKinoDok.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenKinoDrama.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenKinoFantastika.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenKinoKlassika.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenKinoKomediya.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenKinoMistika.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenMedZdrav.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenPlay.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenReceptyGurmana.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenSirtakiTV.ru": {
-   "fails": 4,
-   "last": "http_503"
-  },
-  "CityEdenTV.ru": {
-   "fails": 103,
-   "last": "http_503"
-  },
-  "CurrentTimeTV.cz": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "DW.de": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Dacha.ua": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Dagestan.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Dorama.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Enisey.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Eurasia.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "EuronewsRussian.fr": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Eurosport1.fr": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Eurosport2.fr": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "FREEDOM.ua": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "FilmUADrama.ua": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Friday.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Groznyj.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "HopeChannelRussia.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "HorosheeKino.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "HuzurTV.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Ingushetia.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "InterPlus.ua": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Istoki.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "KVNTV.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Kavkaz24.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Kino1.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "KinoTV.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Kinoseriya.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "KlukvaTV.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "KongressTV.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "KulinarTV.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "KurajTV.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Leomax24.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "LifeTV.ee": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "LoveNature.ca": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "MMATVcom.ru": {
-   "fails": 22,
-   "last": "http_404"
-  },
-  "MTRK.kz": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Magnat.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Maidan.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "ManaTserkovOnlayn.pt": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Ministerstvoidey.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Mir.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Moskva24.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "MoskvaDoveriye.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Moymir.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "MuzSoyuz.ru": {
+  "belarus2-by": {
    "fails": 1,
-   "last": "TimeoutError"
+   "last": "RemoteDisconnected"
   },
-  "Muzhskoy.ru": {
-   "fails": 5,
+  "belarus24-by": {
+   "fails": 1,
+   "last": "RemoteDisconnected"
+  },
+  "belarus4-by": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "belarus5-by": {
+   "fails": 1,
+   "last": "RemoteDisconnected"
+  },
+  "bst-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "carousel-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "cgtnrussian-cn": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "channel12-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "channel5international-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "channel8novosibirsk-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "channel9-il": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "chassepeche-fr": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "cityedentv-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "currenttimetv-cz": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "dacha-ua": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "dagestan-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "dorama-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "dw-de": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "enisey-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "eurasia-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "euronewsrussian-fr": {
+   "fails": 99,
+   "last": "ok",
+   "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
+  },
+  "eurosport1-fr": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "eurosport2-fr": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "filmuadrama-ua": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "freedom-ua": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "friday-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "groznyj-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "hopechannelrussia-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "horosheekino-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "huzurtv-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "ingushetia-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "interplus-ua": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "istoki-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "kavkaz24-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "kino1-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "kinoseriya-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "klukvatv-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "kulinartv-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "kurajtv-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "kvntv-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "lifetv-ee": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "lovenature-ca": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "magnat-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "maidan-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "manatserkovonlayn-pt": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "ministerstvoidey-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "mir-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "mmatvcom-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "moskva24-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "moskvadoveriye-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "moymir-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "mtrk-kz": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "muzhskoy-ru": {
+   "fails": 1,
    "last": "InvalidURL"
   },
-  "Muzyka1.ru": {
+  "muzsoyuz-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "MuzykaKino.ru": {
+  "muzyka1-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "MyZenTV.fr": {
+  "muzykakino-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "NST.ru": {
+  "myzentv-fr": {
    "fails": 0,
    "last": "ok"
   },
-  "NTM.ru": {
+  "nikatv-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "NTS.ru": {
+  "nizhniynovgorod24-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "NTV.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "NVKSakha.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Nauka.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "NikaTV.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "NizhniyNovgorod24.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "NovosilkyTV.ua": {
-   "fails": 39,
+  "novosilkytv-ua": {
+   "fails": 1,
    "last": "http_404"
   },
-  "OTVPrim.ru": {
+  "ntm-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "OsetiyaIryston.ru": {
+  "nts-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "OtkritiymirZdorove.ru": {
+  "nvksakha-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "PatefonaTV.il": {
+  "osetiyairyston-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "PerviyInformationniy.by": {
-   "fails": 62,
+  "otkritiymirzdorove-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "otvprim-ru": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "patefonatv-il": {
+   "fails": 0,
+   "last": "ok"
+  },
+  "perviyinformationniy-by": {
+   "fails": 1,
    "last": "RemoteDisconnected"
   },
-  "Prima.ru": {
+  "prima-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "ProBusiness.ru": {
+  "probusiness-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Prodvizhenie.ru": {
+  "prodvizhenie-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Prosveshchenie.ru": {
+  "prosveshchenie-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "RAZ3International.ua": {
+  "radostmoya-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "RBKTV.ru": {
+  "raz3international-ua": {
    "fails": 0,
    "last": "ok"
   },
-  "RTRPlaneta.ru": {
+  "rbktv-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "RTViUS.us": {
+  "rtrplaneta-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "RUTV.ru": {
+  "rtvius-us": {
    "fails": 0,
    "last": "ok"
   },
-  "RadostMoya.ru": {
+  "russia24-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Russia1.ru": {
+  "russiak-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Russia24.ru": {
+  "russkiyroman-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "RussiaK.ru": {
+  "rutv-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Russkiyroman.ru": {
+  "s1-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "S1.ru": {
+  "salyam-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "STV.by": {
+  "samara24-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Salyam.ru": {
+  "sanktpeterburg-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Samara24.ru": {
+  "sever-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "SamaraGIS.ru": {
+  "shoppinglive-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "SanktPeterburg.ru": {
+  "sibir24-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Sever.ru": {
+  "silkway-kz": {
    "fails": 0,
    "last": "ok"
   },
-  "ShoppingLive.ru": {
+  "simon-ua": {
    "fails": 0,
    "last": "ok"
   },
-  "Sibir24.ru": {
+  "smotrim100detskoe-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "SilkWay.kz": {
+  "smotrim100fakty-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Simon.ua": {
+  "smotrim100gorkogo-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Smotrim100Detskoe.ru": {
+  "smotrim100k1-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Smotrim100Fakty.ru": {
+  "smotrim100klassika-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Smotrim100Gorkogo.ru": {
+  "smotrim100lyubov-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Smotrim100Klassika.ru": {
+  "smotrim100muzhskoe-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Smotrim100Lyubov.ru": {
+  "smotrim100prazdnik-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Smotrim100Muzhskoe.ru": {
+  "smotrim100talkshow-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Smotrim100Prazdnik.ru": {
+  "smotrimchestnyydetektiv-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Smotrim100Talkshow.ru": {
+  "soyuz-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Smotrim100k1.ru": {
+  "spas-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "SmotrimChestnyyDetektiv.ru": {
+  "stv-by": {
    "fails": 0,
    "last": "ok"
   },
-  "Solnce.ru": {
+  "subbota-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Soyuz.ru": {
+  "surgut24-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Soyuzny.ru": {
+  "svoyotv-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Spas.ru": {
+  "teledom-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Sportivnyy.ru": {
+  "telekanalkrasnodar-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Subbota.ru": {
+  "telplus-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Surgut24.ru": {
+  "theexplorers-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "SvoyoTV.ru": {
+  "tnvplanet-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "TNVPlanet.ru": {
+  "tolk-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "TNVTatarstan.ru": {
+  "tvbricsrussian-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "TVBRICSRussian.ru": {
+  "tvcentr-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "TVCentr.ru": {
+  "tvmanarusskiy-pt": {
    "fails": 0,
    "last": "ok"
   },
-  "TVManaRusskiy.pt": {
+  "tvrain-nl": {
    "fails": 0,
    "last": "ok"
   },
-  "TVRain.nl": {
+  "ugratv-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "TeleDom.ru": {
+  "ulytau-kz": {
    "fails": 0,
    "last": "ok"
   },
-  "TelekanalKrasnodar.ru": {
+  "univertv-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Telplus.ru": {
+  "ural24-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "TheExplorers.ru": {
+  "vitrinatv-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Tolk.ru": {
+  "vivarussia-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "U.ru": {
+  "vmesterf-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "UgraTV.ru": {
+  "volgograd24-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Ulytau.kz": {
+  "vostok24-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "UniverTV.ru": {
+  "yapervyy-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "Ural24.ru": {
+  "yuvelirochka-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "VIVARussia.ru": {
+  "zapad24-ru": {
    "fails": 0,
    "last": "ok"
   },
-  "VitrinaTV.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "VmesteRF.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Volgograd24.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Vostok24.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "YaPervyy.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Yuvelirochka.ru": {
-   "fails": 1,
-   "last": "TimeoutError"
-  },
-  "Zapad24.ru": {
-   "fails": 0,
-   "last": "ok"
-  },
-  "Zvezda.ru": {
+  "zvezda-ru": {
    "fails": 0,
    "last": "ok"
   }
  },
- "checked_at": "2026-12-18T09:48:03Z",
- "euronewsrussian-fr": {
-  "fails": 99,
-  "parked": "English audio, Russian subtitles only (George 2026-12-11 10:14 CT); parked, not deleted"
- }
+ "checked_at": "2026-12-23T05:31:40Z"
 }
