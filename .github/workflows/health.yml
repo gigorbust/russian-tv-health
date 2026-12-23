@@ -14,7 +14,9 @@ jobs:
       - run: |
           set -euo pipefail
           python3 health.py --selftest
-          curl -fsSL --max-time 30 -o /tmp/channels.json https://russiantv.georgegayl.com/live_tv/channels.json
+          # v2 no longer publishes /live_tv/channels.json; read channels + streams from the public /live/ page instead.
+          curl -fsSL --max-time 30 -o /tmp/live.html https://russiantv.georgegayl.com/live/
+          python3 from_live.py /tmp/live.html /tmp/channels.json
           [ -f health.json ] && cp health.json /tmp/prev.json || echo '{}' > /tmp/prev.json
           python3 health.py /tmp/channels.json /tmp/prev.json health.json
           python3 park.py health.json parked.json
