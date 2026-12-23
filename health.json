@@ -145,15 +145,15 @@
    "last": "ok"
   },
   "belarus1-by": {
-   "fails": 2,
+   "fails": 3,
    "last": "RemoteDisconnected"
   },
   "belarus2-by": {
-   "fails": 2,
+   "fails": 3,
    "last": "RemoteDisconnected"
   },
   "belarus24-by": {
-   "fails": 2,
+   "fails": 3,
    "last": "RemoteDisconnected"
   },
   "belarus4-by": {
@@ -161,7 +161,7 @@
    "last": "ok"
   },
   "belarus5-by": {
-   "fails": 2,
+   "fails": 3,
    "last": "RemoteDisconnected"
   },
   "bst-ru": {
@@ -266,8 +266,8 @@
    "last": "ok"
   },
   "huzurtv-ru": {
-   "fails": 1,
-   "last": "TimeoutError"
+   "fails": 0,
+   "last": "ok"
   },
   "ingushetia-ru": {
    "fails": 0,
@@ -330,8 +330,8 @@
    "last": "ok"
   },
   "ministerstvoidey-ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "mir-ru": {
    "fails": 0,
@@ -350,8 +350,8 @@
    "last": "ok"
   },
   "moymir-ru": {
-   "fails": 1,
-   "last": "URLError"
+   "fails": 0,
+   "last": "ok"
   },
   "mtrk-kz": {
    "fails": 0,
@@ -386,7 +386,7 @@
    "last": "ok"
   },
   "novosilkytv-ua": {
-   "fails": 2,
+   "fails": 3,
    "last": "http_404"
   },
   "ntm-ru": {
@@ -418,7 +418,7 @@
    "last": "ok"
   },
   "perviyinformationniy-by": {
-   "fails": 2,
+   "fails": 3,
    "last": "RemoteDisconnected"
   },
   "prima-ru": {
@@ -426,8 +426,8 @@
    "last": "ok"
   },
   "probusiness-ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "prodvizhenie-ru": {
    "fails": 0,
@@ -446,8 +446,8 @@
    "last": "ok"
   },
   "rbktv-ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "rtrplaneta-ru": {
    "fails": 0,
@@ -582,8 +582,8 @@
    "last": "ok"
   },
   "telplus-ru": {
-   "fails": 0,
-   "last": "ok"
+   "fails": 1,
+   "last": "TimeoutError"
   },
   "theexplorers-ru": {
    "fails": 0,
@@ -666,5 +666,5 @@
    "last": "ok"
   }
  },
- "checked_at": "2026-12-23T06:07:07Z"
+ "checked_at": "2026-12-23T06:50:14Z"
 }
